@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thu mua iPhone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h2>📱 THU MUA IPHONE GIÁ CAO</h2>
+</header>
+
+<div class="hero">
+<h1>Check giá iPhone trong 5 giây</h1>
+<p>Nhập thông tin để nhận giá</p>
+</div>
+
+<div class="container">
+
+<div class="trust">🔥 127 khách đã check hôm nay</div>
+
+<h3>Dòng máy</h3>
+<select id="model"></select>
+
+<h3>Dung lượng</h3>
+<select id="storage">
+<option value="">-- chọn --</option>
+<option value="64">64GB</option>
+<option value="128">128GB</option>
+<option value="256">256GB</option>
+<option value="512">512GB</option>
+<option value="1tb">1TB</option>
+</select>
+
+<h3>Pin</h3>
+<select id="battery">
+<option value="">-- chọn --</option>
+<option value="95">≥ 90%</option>
+<option value="88">85–89%</option>
+<option value="82">80–84%</option>
+<option value="75">< 80%</option>
+</select>
+
+<h3>Ngoại hình</h3>
+<select id="damage">
+<option value="">-- chọn --</option>
+<option value="đẹp">Đẹp</option>
+<option value="nhẹ">Trầy nhẹ</option>
+<option value="viền">Trầy viền</option>
+<option value="nặng">Móp</option>
+</select>
+
+<h3>Màn hình</h3>
+<select id="screen">
+<option value="">-- chọn --</option>
+<option value="zin">Zin</option>
+<option value="oled">Đã thay OLED</option>
+<option value="bể">Bể / sọc</option>
+</select>
+
+<h3>Zalo</h3>
+<input type="text" id="zalo" placeholder="Nhập số Zalo">
+
+<button onclick="showPrice()">XEM GIÁ NGAY</button>
+
+<div id="result"></div>
+
+</div>
+
+<!-- ADMIN -->
+<div id="adminBtn">⚙️</div>
+
+<script src="script.js"></script>
+</body>
+</html>
